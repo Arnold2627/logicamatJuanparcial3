@@ -1,2 +1,0 @@
-# logicamatJuanparcial3
-codigo
